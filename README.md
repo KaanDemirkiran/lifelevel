@@ -187,3 +187,4 @@ Bu proje; **Flutter** mobil geliştirme, **OOP** ile model tasarımı, **SharedP
 **Geliştirici:** Öğrenci  
 **Ders:** BGT 132 – Yazılım Geliştirme Teknolojileri  
 **Teknoloji:** Flutter + Dart
+ 
